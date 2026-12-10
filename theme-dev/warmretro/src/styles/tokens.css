@@ -1,0 +1,112 @@
+/* WarmRetro design tokens — Warm Retro + Neo-Brutalism */
+:root {
+  --color-background: #f5efe5;
+  --color-surface: #fbf6ee;
+  --color-surface-secondary: #f0e8dc;
+  --color-surface-sunken: #ece3d4;
+
+  --color-primary: #b5d69a;
+  --color-primary-hover: #a5c987;
+  --color-primary-active: #95b978;
+  --color-primary-soft: #e3eed6;
+
+  --color-accent: #c66a43;
+  --color-accent-soft: #f3ddd2;
+
+  --color-text: #29251f;
+  --color-text-secondary: #827a6f;
+  --color-text-muted: #a69b8d;
+  --color-on-primary: #29251f;
+
+  --color-border: #c9bfaf;
+  --color-border-soft: #ddd4c4;
+  --color-border-strong: #29251f;
+
+  --color-success: #8cbf83;
+  --color-success-soft: #e2eedd;
+  --color-warning: #e6bc76;
+  --color-warning-soft: #f6ead2;
+  --color-danger: #d9796d;
+  --color-danger-soft: #f5dfda;
+  --color-info: #a9bbd4;
+  --color-info-soft: #e2e8f1;
+
+  --shadow-color: #29251f;
+  --shadow-hard: 2px 3px 0 var(--shadow-color);
+  --shadow-hard-small: 1px 2px 0 var(--shadow-color);
+  --shadow-soft: 0 1px 3px rgba(41, 37, 31, 0.07), 0 4px 14px rgba(41, 37, 31, 0.05);
+
+  --radius-small: 6px;
+  --radius-medium: 10px;
+  --radius-large: 14px;
+
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial,
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
+  --font-mono:
+    ui-monospace, 'SF Mono', 'Cascadia Mono', 'JetBrains Mono', Menlo, Consolas,
+    'Liberation Mono', monospace;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 34px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  --header-height: 60px;
+  --content-max: 1120px;
+
+  --input-height: 42px;
+  --btn-height: 40px;
+
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+}
+
+[data-theme='dark'] {
+  --color-background: #211e19;
+  --color-surface: #2a2620;
+  --color-surface-secondary: #332e27;
+  --color-surface-sunken: #1b1915;
+
+  --color-primary: #a8cc8c;
+  --color-primary-hover: #b5d69a;
+  --color-primary-active: #98bd7c;
+  --color-primary-soft: #3a4230;
+
+  --color-accent: #d98a63;
+  --color-accent-soft: #46312a;
+
+  --color-text: #ece5d8;
+  --color-text-secondary: #a89e8e;
+  --color-text-muted: #7d7568;
+  --color-on-primary: #21241b;
+
+  --color-border: #4b453b;
+  --color-border-soft: #3c372f;
+  --color-border-strong: #ece5d8;
+
+  --color-success: #8cbf83;
+  --color-success-soft: #333d2c;
+  --color-warning: #e6bc76;
+  --color-warning-soft: #453a26;
+  --color-danger: #d9796d;
+  --color-danger-soft: #472e29;
+  --color-info: #a9bbd4;
+  --color-info-soft: #2e3542;
+
+  --shadow-color: #12100c;
+  --shadow-soft: 0 1px 3px rgba(0, 0, 0, 0.35), 0 4px 14px rgba(0, 0, 0, 0.25);
+}

@@ -1,0 +1,26 @@
+{
+  "name": "WarmRetro",
+  "description": "Warm Retro + Neo-Brutalism theme for Xboard (Vue3, light/dark, responsive)",
+  "version": "1.0.0",
+  "images": "",
+  "configs": [
+    {
+      "label": "默认外观模式",
+      "placeholder": "用户未手动选择时的默认模式",
+      "field_name": "default_theme_mode",
+      "field_type": "select",
+      "select_options": {
+        "auto": "跟随系统",
+        "light": "浅色",
+        "dark": "深色"
+      },
+      "default_value": "auto"
+    },
+    {
+      "label": "自定义页脚HTML",
+      "placeholder": "可以实现客服JS代码的加入等",
+      "field_name": "custom_html",
+      "field_type": "textarea"
+    }
+  ]
+}
