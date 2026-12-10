@@ -14,13 +14,10 @@ services:
     restart: unless-stopped
     ports:
       - "7001:7001"
+      - "3306:3307"
     volumes:
-      - ./.env:/www/.env
-      - ./.docker/.data/:/www/.docker/.data
-      - ./storage/logs:/www/storage/logs
-      - ./storage/theme:/www/storage/theme
-      - ./plugins:/www/plugins
-      - redis-data:/data
+      - ./:/www
+      - /work/redis-data:/data
     environment:
       - RESOURCE_PROFILE=balanced      # minimal | balanced | performance | auto
       - ENABLE_HORIZON=true
